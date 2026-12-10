@@ -7,7 +7,7 @@ Content, NAP, phone, hours, specials, menu, team, and reviews are from https://w
 - Address: 2201 Double Creek Dr, Suite 4001, Round Rock, TX 78664
 - Phone: (512) 995-7699
 - Hours: Monday to Friday, 8:00am to 6:00pm
-- New patient specials from the live /special/ page, including the acupuncture offer
+- New patient specials from the live /special/ page
 - Additional promotions from the live /additional-offers/ page (it is on this location's menu)
 - /ai-generated-content-disclaimer/ is not included
 - noindex,nofollow on every page and robots.txt Disallow: /
