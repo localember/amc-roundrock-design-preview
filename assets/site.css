@@ -282,7 +282,7 @@ footer .logo-w{width:240px;margin-bottom:18px}
 .prose p,.prose li{color:var(--ink2)}
 .prose ul{padding-left:1.2em;margin:0 0 1.2em}
 .prose li{margin-bottom:8px}
-.prose a{color:var(--blue)}
+.prose a:not(.btn),.prose a:not(.btn):hover,.prose a:not(.btn):focus,.prose a:not(.btn):focus-visible{color:var(--blue)}
 .answer{background:#f2f8ea;border-left:5px solid var(--green);border-radius:10px;padding:18px 22px;margin:0 0 24px}
 .answer b{display:block;font:800 12px var(--head);letter-spacing:2px;text-transform:uppercase;color:#5d8f22;margin-bottom:6px}
 .answer p{margin:0;font-size:18px;color:var(--ink)}
