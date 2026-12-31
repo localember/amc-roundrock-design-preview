@@ -199,7 +199,7 @@ footer .logo-w{width:240px;margin-bottom:18px}
   .hero{min-height:0;flex-direction:column;align-items:stretch}
   .hero .veil{background:linear-gradient(180deg,rgba(34,31,32,.55) 0%,rgba(34,31,32,.88) 60%,rgba(34,31,32,.96) 100%)}
   .hero .wrap{padding-top:120px;padding-bottom:40px}
-  .hero h1{text-wrap:balance}
+  .hero h1{text-wrap:pretty}
   .hero p.lead{font-size:17px}
   .hero .ctas .btn{width:100%}
   .trust{position:relative;background:rgba(255,255,255,.06)}
